@@ -1,6 +1,9 @@
 # La Floristería · Atelier de flores
 
-[Abrir la demo](https://floristeria-atelier.glassylamb256.chatgpt.site)
+[![Abrir demo](.github/abrir-demo.svg)](https://floristeria-atelier.glassylamb256.chatgpt.site/)
+
+[Ver en el navegador](https://floristeria-atelier.glassylamb256.chatgpt.site/) · Sin instalación ni inicio de sesión.
+
 Propuesta independiente de demostración para Junín, Buenos Aires. No es el sitio oficial. No procesa transacciones.
 
 ## Uso
