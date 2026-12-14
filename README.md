@@ -16,6 +16,6 @@ Fotos y dirección según la cuenta del atelier. Las consultas se copian y se en
 - https://www.instagram.com/p/Dfic56axAwl/
 - https://www.instagram.com/p/DfQb66Hu3Im/
 - https://www.instagram.com/p/DemODt-lQgh/
-- https://www.instagram.com/p/DemNcCTMwaW/
+- https://www.instagram.com/p/Ddi1KR1RL6X/
 
 Los derechos de la marca y las fotografías pertenecen a sus respectivos titulares. Verificar autorizaciones y datos comerciales antes del lanzamiento oficial. Tipografías y Lucide con sus licencias en assets.
